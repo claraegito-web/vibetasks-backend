@@ -17,7 +17,8 @@ app.add_middleware(
 # ---------------------------------------------------------
 # COLE A SUA CHAVE DE API AQUI (entre as aspas)
 # ---------------------------------------------------------
-genai.configure(api_key="AIzaSyBdLftOO7wwqezg-TDqUEE83lELr9u1_BA")
+import os
+genai.configure(api_key=os.environ.get("GOOGLE_API_KEY"))
 
 modelo = genai.GenerativeModel('gemini-2.5-flash')
 
